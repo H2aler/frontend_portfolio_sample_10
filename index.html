@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inconsolata:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Magnetic Cursor -->
+    <div class="magnetic-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Animated Background -->
+    <canvas id="particle-canvas"></canvas>
+    <div class="bg-lines"></div>
+    <div class="bg-gradient"></div>
+    <div class="glitch-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="nav-logo">
+                <div class="logo-shape"></div>
+                <span class="logo-text">PORTFOLIO</span>
+            </div>
+            <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-text="HOME">HOME</a></li>
+                <li><a href="#work" class="nav-link" data-text="WORK">WORK</a></li>
+                <li><a href="#about" class="nav-link" data-text="ABOUT">ABOUT</a></li>
+                <li><a href="#contact" class="nav-link" data-text="CONTACT">CONTACT</a></li>
+            </ul>
+            <div class="nav-indicator"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-marquee">
+                    <div class="marquee-content">
+                        <span>FRONTEND DEVELOPER</span>
+                        <span>FRONTEND DEVELOPER</span>
+                        <span>FRONTEND DEVELOPER</span>
+                    </div>
+                </div>
+                <h1 class="hero-title">
+                    <span class="glitch-text" data-text="I'M A">I'M A</span>
+                    <br>
+                    <span class="glitch-text" data-text="FRONTEND">FRONTEND</span>
+                    <br>
+                    <span class="glitch-text" data-text="DEVELOPER">DEVELOPER</span>
+                </h1>
+                <p class="hero-description">
+                    사용자 경험을 중시하며, 코드로 아이디어를 현실로 만드는 개발자입니다.
+                    깔끔한 코드와 직관적인 인터페이스를 만드는 것을 좋아합니다.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#work" class="btn-magnetic">
+                        <span class="btn-text">VIEW WORK</span>
+                        <div class="btn-bg"></div>
+                        <div class="btn-shine"></div>
+                    </a>
+                    <a href="#contact" class="btn-magnetic outline">
+                        <span class="btn-text">CONTACT</span>
+                        <div class="btn-bg"></div>
+                    </a>
+                </div>
+                <div class="hero-scroll">
+                    <div class="scroll-text">SCROLL</div>
+                    <div class="scroll-line"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="visual-grid">
+                <div class="grid-cell" data-cell="0"></div>
+                <div class="grid-cell" data-cell="1"></div>
+                <div class="grid-cell" data-cell="2"></div>
+                <div class="grid-cell" data-cell="3"></div>
+                <div class="grid-cell" data-cell="4"></div>
+                <div class="grid-cell" data-cell="5"></div>
+                <div class="grid-cell" data-cell="6"></div>
+                <div class="grid-cell" data-cell="7"></div>
+                <div class="grid-cell" data-cell="8"></div>
+                <div class="grid-cell" data-cell="9"></div>
+                <div class="grid-cell" data-cell="10"></div>
+                <div class="grid-cell" data-cell="11"></div>
+                <div class="grid-cell" data-cell="12"></div>
+                <div class="grid-cell" data-cell="13"></div>
+                <div class="grid-cell" data-cell="14"></div>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <div class="stat-value" data-target="50">0</div>
+                <div class="stat-label">PROJECTS</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" data-target="5">0</div>
+                <div class="stat-label">YEARS</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-value" data-target="100">0</div>
+                <div class="stat-label">COMMITS</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">01</span>
+                <h2 class="section-title">
+                    <span class="title-word">SELECTED</span>
+                    <span class="title-word">WORK</span>
+                </h2>
+            </div>
+            <div class="work-grid">
+                <div class="work-card" data-work="1">
+                    <div class="card-image">
+                        <div class="image-wrapper">
+                            <div class="image-bg"></div>
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h3 class="overlay-title">E-Commerce Platform</h3>
+                                    <p class="overlay-desc">React와 TypeScript를 활용한 전자상거래 플랫폼</p>
+                                    <div class="overlay-tech">
+                                        <span>React</span>
+                                        <span>TypeScript</span>
+                                        <span>Node.js</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="info-meta">
+                            <span class="meta-year">2024</span>
+                            <span class="meta-category">WEB APP</span>
+                        </div>
+                        <h3 class="info-title">E-Commerce Platform</h3>
+                        <p class="info-desc">React와 TypeScript를 활용한 전자상거래 플랫폼 개발</p>
+                        <a href="#" class="info-link">
+                            <span>VIEW PROJECT</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M5 15L15 5M15 5H5M15 5V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="work-card" data-work="2">
+                    <div class="card-image">
+                        <div class="image-wrapper">
+                            <div class="image-bg"></div>
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h3 class="overlay-title">Dashboard App</h3>
+                                    <p class="overlay-desc">실시간 데이터 시각화 대시보드</p>
+                                    <div class="overlay-tech">
+                                        <span>Vue.js</span>
+                                        <span>D3.js</span>
+                                        <span>Python</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="info-meta">
+                            <span class="meta-year">2024</span>
+                            <span class="meta-category">DASHBOARD</span>
+                        </div>
+                        <h3 class="info-title">Dashboard Application</h3>
+                        <p class="info-desc">실시간 데이터 시각화 대시보드</p>
+                        <a href="#" class="info-link">
+                            <span>VIEW PROJECT</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M5 15L15 5M15 5H5M15 5V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="work-card" data-work="3">
+                    <div class="card-image">
+                        <div class="image-wrapper">
+                            <div class="image-bg"></div>
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h3 class="overlay-title">Mobile Web App</h3>
+                                    <p class="overlay-desc">모바일 우선 설계 웹 애플리케이션</p>
+                                    <div class="overlay-tech">
+                                        <span>Next.js</span>
+                                        <span>Tailwind</span>
+                                        <span>PWA</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="info-meta">
+                            <span class="meta-year">2023</span>
+                            <span class="meta-category">MOBILE</span>
+                        </div>
+                        <h3 class="info-title">Mobile Web App</h3>
+                        <p class="info-desc">모바일 우선 설계 웹 애플리케이션</p>
+                        <a href="#" class="info-link">
+                            <span>VIEW PROJECT</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M5 15L15 5M15 5H5M15 5V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="work-card" data-work="4">
+                    <div class="card-image">
+                        <div class="image-wrapper">
+                            <div class="image-bg"></div>
+                            <div class="image-overlay">
+                                <div class="overlay-content">
+                                    <h3 class="overlay-title">Design System</h3>
+                                    <p class="overlay-desc">재사용 가능한 컴포넌트 라이브러리</p>
+                                    <div class="overlay-tech">
+                                        <span>Storybook</span>
+                                        <span>Design Tokens</span>
+                                        <span>Accessibility</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-info">
+                        <div class="info-meta">
+                            <span class="meta-year">2023</span>
+                            <span class="meta-category">LIBRARY</span>
+                        </div>
+                        <h3 class="info-title">Design System</h3>
+                        <p class="info-desc">재사용 가능한 컴포넌트 라이브러리</p>
+                        <a href="#" class="info-link">
+                            <span>VIEW PROJECT</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M5 15L15 5M15 5H5M15 5V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">02</span>
+                <h2 class="section-title">
+                    <span class="title-word">ABOUT</span>
+                    <span class="title-word">ME</span>
+                </h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>프론트엔드 개발자로서 사용자 중심의 인터페이스를 만드는 것에 관심이 있습니다. 깔끔한 코드와 직관적인 사용자 경험 사이의 균형을 추구합니다.</p>
+                    <p>최신 웹 기술에 대한 지속적인 학습과 실무 경험을 통해 더 나은 솔루션을 제공하고자 합니다.</p>
+                </div>
+                <div class="skills-container">
+                    <div class="skill-card" data-skill="JavaScript">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-progress="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="TypeScript">
+                        <div class="skill-header">
+                            <span class="skill-name">TypeScript</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-progress="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="React">
+                        <div class="skill-header">
+                            <span class="skill-name">React</span>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-progress="88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="Vue.js">
+                        <div class="skill-header">
+                            <span class="skill-name">Vue.js</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-progress="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="CSS">
+                        <div class="skill-header">
+                            <span class="skill-name">CSS/SCSS</span>
+                            <span class="skill-percent">92%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-progress="92"></div>
+                        </div>
+                    </div>
+                    <div class="skill-card" data-skill="Node.js">
+                        <div class="skill-header">
+                            <span class="skill-name">Node.js</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-progress="75"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-num">03</span>
+                <h2 class="section-title">
+                    <span class="title-word">GET</span>
+                    <span class="title-word">IN</span>
+                    <span class="title-word">TOUCH</span>
+                </h2>
+            </div>
+            <div class="contact-content">
+                <p class="contact-intro">프로젝트나 협업에 관심이 있으시다면 언제든지 연락주세요.</p>
+                <div class="contact-grid">
+                    <a href="mailto:hello@example.com" class="contact-card">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M4 8L16 16L28 8M4 8H28V24H4V8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">EMAIL</h3>
+                        <p class="card-value">hello@example.com</p>
+                        <div class="card-arrow">→</div>
+                    </a>
+                    <a href="https://github.com" class="contact-card" target="_blank">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M12 28C6 30 6 26 4 24M20 28V24C20.1 22.7 20.1 21.4 20 21C20.5 20.4 21 19.4 21 18C21 15.8 19.8 14 19 13.3C19.4 12.5 19.4 11.4 19 10C19 10 18 9.5 16 11C14.5 10.5 12.5 10.5 11 11C9 9.5 8 10 8 10C7.6 11.4 7.6 12.5 8 13.3C7.2 14 6 15.8 6 18C6 19.4 6.5 20.4 7 21C6.9 21.4 6.9 22.7 7 24V28M7 24C7 24 5 25 3 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">GITHUB</h3>
+                        <p class="card-value">github.com</p>
+                        <div class="card-arrow">→</div>
+                    </a>
+                    <a href="https://linkedin.com" class="contact-card" target="_blank">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M22 20V26M22 20V16C22 13.8 20.2 12 18 12C15.8 12 14 13.8 14 16V26M22 20H26V26H22V20ZM14 20H10V26H14V20ZM12 10C13.1 10 14 10.9 14 12C14 13.1 13.1 14 12 14C10.9 14 10 13.1 10 12C10 10.9 10.9 10 12 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="card-title">LINKEDIN</h3>
+                        <p class="card-value">linkedin.com</p>
+                        <div class="card-arrow">→</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
